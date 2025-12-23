@@ -24,7 +24,7 @@ import java.util.Map;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("/api/breaks")
+    @RequestMapping("/api/breaks")
 public class BreakController {
 
     private final BreakService breakService;
